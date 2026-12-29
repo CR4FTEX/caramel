@@ -44,7 +44,7 @@ Choices made by the AI that the owner can change:
 - **Mod icon: none.** It was removed under the no-AI-art rule, so the mod list shows its default icon. When the owner or an artist makes one, it goes in `src/main/resources/assets/caramel/icon.png`, with an `"icon": "assets/caramel/icon.png"` line back in `fabric.mod.json`.
 - **Docs:** `README.md`, `CONTRIBUTING.md`, `docs/DESIGN.md` (the vision and the idea log), `docs/TEXTURES.md` (art guide), `CLAUDE.md` (rules for AI sessions), `art-source/README.md`, the two license files, and `.github/` (issue forms, pull request checklist, build workflow). The first draft of the docs was reviewed for accuracy, fidelity to the owner's words and newcomer clarity, and every finding was fixed.
 - **Knowledge vault built:** `caramel-vault/`, open in Obsidian. Start at `_map.md`, which names one note per topic. Every trap in it was reproduced in a scratch copy of the project or checked against a primary source.
-- **CI works:** `.github/workflows/build.yml` builds on every pull request and push to `main`, runs the game tests, and uploads the jars as an artifact. `caramel-vault/ci.md` has the details.
+- **CI works:** `.github/workflows/build.yml` builds on every pull request and every push to `main` (a Markdown-only push is skipped), runs the game tests, checks that `src/main/generated/` matches the datagen providers, and uploads the jars as an artifact. `caramel-vault/ci.md` has the details.
 
 ## Found while checking
 

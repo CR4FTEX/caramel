@@ -306,7 +306,7 @@ As pictured: 3 oak planks in a 2x2 L (top left, bottom left, bottom right) make 
 - Recipes: `CaramelRecipeProvider` (datagen, `src/client/java/io/github/cr4ftex/caramel/client/datagen/`). It writes 97 recipes at `minecraft:<stairs>`, 97 at `caramel:<stairs>_flipped`, 97 at `caramel:<base>_from_<stairs>`, and removes the 103 stonecutter recipes and their 103 unlock advancements with Fabric's always-false load condition. Datagen stops if Minecraft's stairs count stops being 97 or the stonecutter count 103.
 - Fuel: `CaramelBurnTimeProvider` (datagen) writes `caramel:cooking/time_wood_stairs` (225) and `caramel:cooking/time_wool_stairs` (75), built like vanilla's burn times, so a blast furnace or smoker halves them (112 and 37). `io.github.cr4ftex.caramel.fuel.CraftedFuel` (named `StairsFuel` until C-003 widened it), called from `Caramel.onInitialize`, points the 28 stairs that burned in the base game at them (12 wooden, bamboo and bamboo mosaic included, and 16 wool) through Fabric's `DefaultItemComponentEvents.MODIFY`.
 - Game test: `src/gametest/java/io/github/cr4ftex/caramel/gametest/StairsRecipeGameTest.java`, a separate mod `caramel-gametest`, wired by `configureTests` in `build.gradle`. `./gradlew build` and CI run its 9 checks. They read the expected values from the vanilla data pack and check every L rotation and placement, the old staircase, recycling, mixed stairs, the stonecutter, recipe groups and categories, and stairs fuel. Which vanilla ids Caramel's pack touches is checked by `VanillaOverridesGameTest`, and which items have new fuel by `CraftedFuelGameTest`, both shared with the later ideas. `OtherModStairs` registers a test-only stairs in the game-test mod to prove other mods' stairs keep their fuel; it is not on `runClient`'s classpath and not in the mod jar.
-- Generated files: 790 in `src/main/generated/data`. They must be committed, because CI does not run datagen.
+- Generated files: 790 in `src/main/generated/data` at that point. They must be committed: CI reruns datagen and fails if `src/main/generated` does not match the providers.
 - No placeholder textures.
 
 ### C-002: Cheaper slabs, and slabs back into blocks
@@ -361,7 +361,7 @@ As pictured: 2 oak planks side by side in the bottom row of the 2x2 grid make 4 
   - `UnlockAdvancementsGameTest` checks that every recipe in the `caramel` namespace has exactly one unlock advancement.
   - `RecipeTestSupport` holds the helpers these tests and C-001's share.
   - While C-002 was built, five deliberate breaks to the generated files each failed the build, then were undone: a carpet removal deleted, a recycling recipe deleted, the light weighted plate's removal deleted, a slab count changed, the chiseled stone bricks removal deleted.
-- Generated files: 510 new with C-002, 1300 in `src/main/generated/data` in all at that point. They must be committed, because CI does not run datagen.
+- Generated files: 510 new with C-002, 1300 in `src/main/generated/data` in all at that point. They must be committed: CI reruns datagen and fails if `src/main/generated` does not match the providers.
 
 ### C-003: Pressure plates and carpets from slabs
 
