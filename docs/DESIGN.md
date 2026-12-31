@@ -233,14 +233,15 @@ All art must be original. Never copy or rip textures, models or sounds from any 
 4. The status is updated as work moves along, and the key classes and files are listed under "Implementation notes".
 5. Dropped ideas stay in the log, with the reason they were dropped.
 6. The entry's ID is added under each matching heading in "Target areas".
+7. A **Done** idea can still change, when the owner asks for it. The change goes in the same entry, under the same ID, as a dated note ("the owner's change of <date>") in the design notes and the implementation notes, and the pitch is brought up to date with it. The status goes back to **In progress** until the owner has playtested the change and marks the idea Done again. The idea's wiki page is updated to match the entry.
 
-IDs are sequential (C-001, C-002, ...) and never reused. Entries are listed in ID order.
+IDs are sequential (C-001, C-002, ...) and never reused. A new ID is for a new idea, never for a change to an existing one. Entries are listed in ID order.
 
 | Status | Meaning |
 | --- | --- |
 | Pitched | Recorded, not yet agreed on for implementation. |
 | Planned | Design questions answered, ready to build. |
-| In progress | Being implemented. |
+| In progress | Being implemented, or a Done idea being changed. |
 | Done | Implemented, builds, and playtested by the owner. |
 | Dropped | Not going ahead. The reason is noted in the entry. |
 
