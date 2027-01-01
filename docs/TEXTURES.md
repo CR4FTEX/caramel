@@ -37,7 +37,7 @@ Caramel art should look like it belongs in the base game. This is the default, b
 
 ## File format and naming
 
-- Save textures as PNG with an alpha channel (RGBA, 8 bits per channel).
+- Save textures as PNG, 8 bits per channel. RGBA (with an alpha channel) is preferred; palette PNGs are fine too, and so are RGB PNGs for textures with no see-through pixels, such as full blocks.
 - File names are lowercase_snake_case and match the registry id. A block registered as `caramel:example_block` uses `textures/block/example_block.png`; an item `caramel:example_item` uses `textures/item/example_item.png`.
 - When one block needs several textures, use vanilla-style suffixes: `_top`, `_bottom`, `_side`, `_front` (for example `example_block_top.png`).
 - No capital letters, spaces or special characters. Minecraft cannot load resource files named that way.
