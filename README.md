@@ -17,10 +17,10 @@ It has five goals:
 2. **Connect the world to create your stories.** Structures, mobs and lore
    connect with each other and with your progress, so each one is worth the
    journey.
-3. **Fill up the blanks and even out the world.** Every biome of every
+3. **Fill in the blanks and even out the world.** Every biome of every
    dimension gets the same share of quality and its own substance, the End
    above all.
-4. **Creating a living world.** The world catches up with the world-building,
+4. **Create a living world.** The world catches up with the world-building,
    audio and visual design of the spin-offs, and content that was left out
    comes in: from the spin-offs (Minecraft Dungeons, Minecraft Legends,
    Minecraft Earth and Minecraft: Story Mode), the options that lost the yearly
