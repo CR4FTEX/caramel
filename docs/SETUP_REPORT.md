@@ -26,6 +26,7 @@ Timeline: the project was set up on 2026-09-27. C-001 to C-008 were built, playt
 | Knowledge vault | `caramel-vault/` at the repository root, committed with the code. Not `docs/` |
 | Vault dates | None. A note says how Caramel works; git keeps the when |
 | Gold passes | The owner calls `/gold` on the vault when they choose, usually mid-session |
+| Servers | Players must have Caramel to play on a server that has it (owner's decision, 2026-12-31) |
 | Other mods | Vanilla first. Compatibility with other mods is not a priority yet (`docs/DESIGN.md`, "Priorities") |
 | Game tests | Run in every build and in CI, through Fabric's game-test mode; `eula.txt` stays `eula=false` |
 
