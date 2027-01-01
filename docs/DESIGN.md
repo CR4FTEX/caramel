@@ -66,13 +66,13 @@ In short: polish and change the crafting recipes, redefine the work blocks, add 
 
 In short: connect structures, mobs and lore with each other and with the player's progress, add or change content until each one is worth seeking out, and let players carve their own path. The reward should justify "travelling so far away from home".
 
-### Goal 3: Fill up the blanks and even out the world
+### Goal 3: Fill in the blanks and even out the world
 
 > "Caramel wants to fill up those missing gaps that are everywhere in all Dimensions: from the rich but sometimes blank Biomes of the Overworld, the repetitive landscapes of the Nether and especially the barren wastelands of the End. We want to give every Biome of every Dimension the same share of quality and their own substance so that they all feel memorable in their own way, without having one feel left out."
 
 In short: every biome of every dimension, the End's above all, gets the same share of quality and its own substance, so that none feels left out. The owner also asks whether some of the Overworld's woods and the Underground's deepest caves feel a bit barren and repetitive.
 
-### Goal 4: Creating a living world
+### Goal 4: Create a living world
 
 > "No more bland Biomes, no more special treatment for the Spin-offs; let's bridge the gaps of visual quality and fidelity to form a living world!"
 >
