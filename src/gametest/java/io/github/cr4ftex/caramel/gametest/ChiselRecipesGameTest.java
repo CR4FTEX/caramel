@@ -59,7 +59,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 
 // C-009's recipes: each crafted Chisel is its tier's material above any planks, the Netherite Chisel is the Diamond
-// Chisel upgraded on a smithing table, and no cracked, cut, chiseled or pillar block is crafted or smelted any more.
+// Chisel upgraded on a smithing table, and no cracked, cut, chiseled or pillar block is crafted or smelted anymore.
 // Which materials a tier accepts, which recipes made those blocks and which stonecutter recipes still do are all read
 // from the vanilla data pack.
 public class ChiselRecipesGameTest {

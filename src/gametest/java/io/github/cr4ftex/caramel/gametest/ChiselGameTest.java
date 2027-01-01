@@ -83,15 +83,15 @@ public class ChiselGameTest {
 	private static final BlockPos POS = new BlockPos(1, 1, 1);
 	static final ResourceKey<BlockTransformer> CHISEL_TRANSFORMER = ResourceKey.create(Registries.BLOCK_TRANSFORMER, Caramel.id("chisel"));
 	// The sound of carving stone, and the owner's rules for it: the anvil's sound at 1.5 times its pitch and half its
-	// volume, with the subtitle "Block chiselled".
+	// volume, with the subtitle "Block chiseled".
 	private static final Identifier CARVE_STONE = Caramel.id("item.chisel.carve_stone");
 	private static final double ANVIL_PITCH_TIMES = 1.5;
 	private static final double ANVIL_VOLUME_TIMES = 0.5;
-	private static final String CARVE_STONE_SUBTITLE = "Block chiselled";
+	private static final String CARVE_STONE_SUBTITLE = "Block chiseled";
 	// The owner's rule: a Chisel changes at most one block a second, 20 game ticks, and every Chisel shares the wait.
 	private static final int TICKS_BETWEEN_CHANGES = 20;
 	private static final Identifier COOLDOWN_GROUP = Caramel.id("chisel");
-	// The owner's rule: chiselling or stripping throws a quarter of the particles that breaking the block would.
+	// The owner's rule: chiseling or stripping throws a quarter of the particles that breaking the block would.
 	private static final int BREAK_PARTICLES_PER_CARVING = 4;
 
 	// A Chisel's tier, with vanilla's tools of that tier. The flint tier takes the wood tier's place.
@@ -460,7 +460,7 @@ public class ChiselGameTest {
 	}
 
 	// The owner's playtest suggestions: carving stone plays the anvil's sound at 1.5 times its pitch and half its volume,
-	// with the subtitle "Block chiselled", until the owner's commissioned sound replaces it. A transformer plays every sound at pitch 1.0, so the pitch is
+	// with the subtitle "Block chiseled", until the owner's commissioned sound replaces it. A transformer plays every sound at pitch 1.0, so the pitch is
 	// in Caramel's definition of its own sound, read here from the mod's sounds.json, which a server never loads. The
 	// client finds a definition by the event's location, and plays nothing for an event without one.
 	@GameTest

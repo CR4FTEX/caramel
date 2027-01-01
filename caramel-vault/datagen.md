@@ -2,7 +2,7 @@
 
 Caramel's JSON data is generated from Java into `src/main/generated/` by the providers registered in `CaramelDataGenerator`, and that output is committed. They write recipes and their unlock advancements ([[recipes]]), burn times and compost chances ([[fuel]]), villager trades ([[trades]]), for items, tags, block transformers, item definitions, models, names and sounds ([[tools]]), and for blocks, blockstates, models, loot tables, tags and names ([[blocks]]).
 
-The rule is in `CLAUDE.md`, "Layout and conventions", and for people in `CONTRIBUTING.md`, "Where things go"; this note is how it works and what breaks. The behaviour below was reproduced in scratch copies on Loom 1.18.2 and Fabric API 0.161.0+26.3.
+The rule is in `CLAUDE.md`, "Layout and conventions", and for people in `CONTRIBUTING.md`, "Where things go"; this note is how it works and what breaks. The behavior below was reproduced in scratch copies on Loom 1.18.2 and Fabric API 0.161.0+26.3.
 
 ## How it runs
 

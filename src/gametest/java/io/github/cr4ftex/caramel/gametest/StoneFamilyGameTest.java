@@ -131,7 +131,7 @@ public class StoneFamilyGameTest {
 		NEW_BLOCK_NAMES.put("stone_tile_fence", "Stone Tile Fence");
 	}
 
-	// A new block, the vanilla block it is made like, the class of its kind, and the map colour it takes when that is not
+	// A new block, the vanilla block it is made like, the class of its kind, and the map color it takes when that is not
 	// the vanilla block's.
 	record Piece(Block block, Block like, Class<? extends Block> kind, MapColor mapColor) {
 		Piece(Block block, Block like, Class<? extends Block> kind) {
@@ -144,7 +144,7 @@ public class StoneFamilyGameTest {
 	}
 
 	// The pairs from the owner's defaults: made as the game makes the same piece of a family, with the hardness, blast
-	// resistance and sound of the closest game block. The pressure plates take their base block's map colour.
+	// resistance and sound of the closest game block. The pressure plates take their base block's map color.
 	static final List<Piece> PIECES = List.of(
 			new Piece(StoneFamily.STONE_WALL, Blocks.STONE, WallBlock.class),
 			new Piece(StoneFamily.SMOOTH_STONE_STAIRS, Blocks.SMOOTH_STONE, StairBlock.class),
@@ -296,7 +296,7 @@ public class StoneFamilyGameTest {
 		report(helper, IDEA, "name checks", checked, failures);
 	}
 
-	// Each new block is of the class of its kind and has the destroy time, explosion resistance, sound, map colour, tool
+	// Each new block is of the class of its kind and has the destroy time, explosion resistance, sound, map color, tool
 	// requirement, note block instrument and push reaction of the vanilla block it is made like. As a guard, vanilla's
 	// nether brick fence shows the comparison holds for a fence and its block.
 	@GameTest
@@ -325,7 +325,7 @@ public class StoneFamilyGameTest {
 				failures.add(label + " has a different sound type");
 			}
 			if (block.defaultMapColor() != piece.mapColor()) {
-				failures.add(label + " has map colour " + block.defaultMapColor().id + ", expected " + piece.mapColor().id);
+				failures.add(label + " has map color " + block.defaultMapColor().id + ", expected " + piece.mapColor().id);
 			}
 			if (state.requiresCorrectToolForDrops() != likeState.requiresCorrectToolForDrops()) {
 				failures.add(label + " has requiresCorrectToolForDrops " + state.requiresCorrectToolForDrops() + ", expected " + likeState.requiresCorrectToolForDrops());

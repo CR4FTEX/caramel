@@ -487,7 +487,7 @@ public class ChiselPiecesGameTest {
 		return player;
 	}
 
-	// An axe keeps the game's behaviour on powered copper, which the Chisel's refusal of pressed pieces must not touch: it
+	// An axe keeps the game's behavior on powered copper, which the Chisel's refusal of pressed pieces must not touch: it
 	// scrapes a powered bulb and lightning rod, and a plain click opens a powered copper door, whichever the game's own
 	// click would do. The expected blocks are the ones vanilla's axe.json names.
 	@GameTest
@@ -702,7 +702,7 @@ public class ChiselPiecesGameTest {
 	}
 
 	// Clears the space round the position, puts what a state of the block needs there and returns the states to try, as
-	// the game would settle them: stairs with a corner neighbour in front (an outer corner) and without, slabs of each
+	// the game would settle them: stairs with a corner neighbor in front (an outer corner) and without, slabs of each
 	// type, a wall joined to stone on two sides and under another stone, a button on a wall and one on a ceiling, a plate
 	// on stone. A block with no state to carry gives its default.
 	private static List<BlockState> prepare(ServerLevel level, BlockPos pos, Block block, List<String> failures) {
@@ -735,7 +735,7 @@ public class ChiselPiecesGameTest {
 		} else {
 			states.add(base);
 		}
-		// The state the neighbours settle on, which is the one the game keeps; a sample that settles into air, or that
+		// The state the neighbors settle on, which is the one the game keeps; a sample that settles into air, or that
 		// shows nothing of what it is meant to test, would test nothing.
 		List<BlockState> settled = new ArrayList<>();
 		for (BlockState state : states) {
@@ -749,7 +749,7 @@ public class ChiselPiecesGameTest {
 			failures.add("The stairs " + settled.getFirst() + " should be a corner, to test that the shape is kept");
 		}
 		if (block instanceof WallBlock && settled.getFirst().getValue(WallBlock.NORTH) == WallSide.NONE) {
-			failures.add("The wall " + settled.getFirst() + " should be joined to its neighbour, to test that the sides are kept");
+			failures.add("The wall " + settled.getFirst() + " should be joined to its neighbor, to test that the sides are kept");
 		}
 		return settled;
 	}
