@@ -139,7 +139,7 @@ public final class StoneFamily {
 		return register(name, properties -> new ButtonBlock(BlockSetType.STONE, 20, properties), Blocks.buttonProperties());
 	}
 
-	// Vanilla's stone pressure plate, in its block's map colour.
+	// Vanilla's stone pressure plate, in its block's map color.
 	private static Block pressurePlate(String name, Block base) {
 		return register(name, properties -> new PressurePlateBlock(BlockSetType.STONE, properties), Properties.of()
 				.mapColor(base.defaultMapColor())
