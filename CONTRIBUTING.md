@@ -94,7 +94,7 @@ caramel-vault/                                      How the build and tooling wo
 - Mark fields and methods that a mixin adds with `@Unique` and prefix their names with `caramel$`, so they cannot clash with other mods.
 - Common mixins go in package `io.github.cr4ftex.caramel.mixin` and are listed in the `mixins` array of `src/main/resources/caramel.mixins.json`. Client mixins go in `io.github.cr4ftex.caramel.client.mixin` and are listed in the `client` array of `src/client/resources/caramel.client.mixins.json`.
 - Both configs set `"defaultRequire": 1`. Leave it that way: it is what catches broken mixins after a Minecraft update. What it does, and when a broken mixin surfaces, is in `caramel-vault/mixins.md`.
-- Add a comment explaining why the mixin is needed, and note it in the idea's entry in `docs/DESIGN.md`.
+- Add a comment explaining why the mixin is needed, and give the reason in the pull request description, so the owner can note it in the idea's entry in `docs/DESIGN.md`.
 
 ## Picking up work
 
