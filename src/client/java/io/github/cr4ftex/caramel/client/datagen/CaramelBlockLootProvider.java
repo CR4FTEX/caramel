@@ -40,7 +40,7 @@ public class CaramelBlockLootProvider extends FabricBlockLootSubProvider {
 			}
 		}
 		// C-010: Stone and every block of its set drop their Cobbled Stone counterpart, and themselves with Silk Touch,
-		// as Stone already drops Cobblestone.
+		// as Stone itself does in the base game.
 		add(StoneFamily.STONE_WALL, createSingleItemTableWithSilkTouch(StoneFamily.STONE_WALL, Blocks.COBBLESTONE_WALL));
 		add(Blocks.STONE_STAIRS, createSingleItemTableWithSilkTouch(Blocks.STONE_STAIRS, Blocks.COBBLESTONE_STAIRS));
 		add(Blocks.STONE_BUTTON, createSingleItemTableWithSilkTouch(Blocks.STONE_BUTTON, StoneFamily.COBBLESTONE_BUTTON));
