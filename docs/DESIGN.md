@@ -566,7 +566,7 @@ As pictured: 6 oak planks in 2 columns make 16 oak doors, 6 oak planks in 2 rows
 
 ### C-009: The Chisel, the first primitive tool
 
-- **Status:** In progress
+- **Status:** Done
 - **Area:** Tools; Blocks and Items; Recipes; Crafting and Smithing; Work Blocks
 - **Source:** Caramel's own ideas
 
@@ -628,6 +628,7 @@ The Chisel:
 - Servers: players must have Caramel to play on a server that has it (the owner's rule, 2026-12-31). The other way around (asked, owner's answer), a player with Caramel should still be able to join a server without it. There the Chisels have no right click, and cannot be obtained. This was worked out from the game's code and never tried ("Multiplayer", below).
 - Left as the base game has them, and told to the owner as options: a furnace turns the base game's iron, golden and copper tools into a nugget, and not the Chisels; the advancements "Getting an Upgrade" and "Isn't It Iron Pick" ask for a pickaxe; the torch recipe unlocks on a stone pickaxe.
 - American spelling (the owner's change of 2026-12-31): the subtitle of the stone carving sound reads "Block chiseled", where it read "Block chiselled". All of Caramel's own text takes American spelling, as the game's names do, such as Chiseled Stone Bricks. The sound and everything else about the Chisel stay as they were.
+- Playtest of the American spelling (owner's report with a screenshot, 2027-01-01): carving a block shows the subtitle "Block chiseled". The owner marked C-009 Done again.
 - Third playtest (owner): all particle checks passed, on stone, in a wall, stripping with a Chisel and with an axe, bamboo, copper left to its own sparks, the smaller burst, and none while waiting. The owner marked C-009 Done.
 - Second playtest (owner): everything worked. The owner then asked for the subtitle "Block chiselled", for a Chisel to change at most one block a second, and for the carving sound at half its volume, so held clicks no longer pile up loud sounds.
 - Playtest (owner): every check worked as intended but one. The anvil put a Sharpness book on a Chisel, in creative mode. There the base game's anvil skips the check of which items an enchantment fits, so a book goes on any item, a pickaxe included, unless it clashes with an enchantment the item already has. In survival it refuses, as a test now shows. The enchanting table and `/enchant` keep the item's own rules in every game mode. The checklist had not said that step needed survival.
