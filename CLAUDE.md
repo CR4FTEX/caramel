@@ -11,6 +11,7 @@ Caramel (mod id `caramel`) is a Fabric mod for Minecraft Java Edition, owned by 
 - The owner pitches ideas one at a time. You implement them; the owner playtests.
 - Before writing code for a pitch, record it in the idea log in `docs/DESIGN.md` (next free C-### ID, status Pitched, faithful summary), and list its ID under each matching heading in "Target areas". Keep the entry's status, design notes and implementation notes current as you work.
 - Only the owner marks an idea Done, after playtesting it.
+- The owner can change a Done idea. Record the change in that idea's own entry, under the same ID, as a dated note ("the owner's change of <date>"), and bring its pitch up to date. Never open a new C-### for it. Set the status back to In progress until the owner has playtested the change and marks the idea Done again, and update the idea's wiki page to match (`docs/DESIGN.md`, "How it works").
 - Ask the owner about genuine design decisions instead of guessing. Record the answers in the entry.
 - Do not steer too far from the game's core identity and gameplay loop. The owner has the final say on their own ideas.
 - Never build features the owner did not ask for. Suggesting them is welcome; implementing them is not.
