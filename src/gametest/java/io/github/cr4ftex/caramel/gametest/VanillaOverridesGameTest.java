@@ -118,7 +118,7 @@ public class VanillaOverridesGameTest {
 		Set<Identifier> trades = PressurePlatesAndCarpetsGameTest.vanillaCarpetTrades(helper).keySet();
 
 		// C-010 also replaces the loot tables of the Stone family's variants, and no other: Stone itself already drops
-		// cobblestone in vanilla.
+		// cobbled stone in vanilla.
 		Set<Identifier> lootTables = StoneFamilyGameTest.vanillaStoneLootTables();
 
 		compare(failures, IDEAS, "recipe", recipes, packFiles(helper, Caramel.MOD_ID, Registries.RECIPE).keySet());

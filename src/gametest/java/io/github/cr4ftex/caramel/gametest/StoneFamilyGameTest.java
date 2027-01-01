@@ -234,8 +234,8 @@ public class StoneFamilyGameTest {
 			Items.STONE_BRICK_WALL, List.of(new Cut(StoneFamily.STONE_BRICK, 2)));
 
 	// The blocks the base game's Stone family keeps the ids of, and the Cobbled Stone counterpart each drops without Silk
-	// Touch: the owner's rule is that Stone and every block of its set drop their cobbled version, as Stone drops
-	// Cobblestone today.
+	// Touch: the owner's rule is that Stone and every block of its set drop their cobbled version, as Stone
+	// itself does in the base game.
 	private static final Map<Block, Item> COBBLED_COUNTERPARTS = new LinkedHashMap<>();
 
 	static {
@@ -656,7 +656,7 @@ public class StoneFamilyGameTest {
 	}
 
 	// The owner's rule: every piece of Stone's, Cobbled Stone's and Cobbled Mossy Stone's sets smelts as its block does, the
-	// block of vanilla's smelting of cobblestone into stone. Cobbled Stone's and Cobbled Mossy Stone's stairs, slab, wall,
+	// block of vanilla's smelting of cobbled stone into stone. Cobbled Stone's and Cobbled Mossy Stone's stairs, slab, wall,
 	// button and pressure plate smelt into Stone's, and Stone's into Smooth Stone's, 15 recipes and the 3 of the blocks.
 	// Each takes vanilla's time and experience times what the piece is worth in blocks (a stairs 3/4, a slab and a wall
 	// 1/2, a button 1/20, a pressure plate 1/16), the time rounded up. Only the furnace smelts them, and nothing else in
@@ -670,7 +670,7 @@ public class StoneFamilyGameTest {
 		checked++;
 		if (!(vanillaStone instanceof SmeltingRecipe vanillaSmelting) || !vanillaSmelting.input().test(new ItemStack(Items.COBBLESTONE))
 				|| !vanillaSmelting.assemble(new SingleRecipeInput(new ItemStack(Items.COBBLESTONE))).is(Items.STONE)) {
-			failures.add("Vanilla's minecraft:stone is " + vanillaStone + ", expected the smelting of cobblestone into stone");
+			failures.add("Vanilla's minecraft:stone is " + vanillaStone + ", expected the smelting of cobbled stone into stone");
 			report(helper, IDEA, "smelting checks", checked, failures);
 			return;
 		}
@@ -963,7 +963,7 @@ public class StoneFamilyGameTest {
 	}
 
 	// The loot tables in the minecraft namespace that C-010 replaces: those of vanilla's Stone family's variants. Stone
-	// itself already drops cobblestone in vanilla.
+	// itself already drops cobbled stone in vanilla.
 	static Set<Identifier> vanillaStoneLootTables() {
 		Set<Identifier> tables = new TreeSet<>();
 		for (BlockFamily.Variant variant : List.of(BlockFamily.Variant.STAIRS, BlockFamily.Variant.SLAB, BlockFamily.Variant.BUTTON, BlockFamily.Variant.PRESSURE_PLATE)) {

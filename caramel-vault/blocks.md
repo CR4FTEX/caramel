@@ -35,7 +35,7 @@ How Caramel adds a block and its item, gives it a look, drops, tags and a name, 
 
 - `CaramelBlockLootProvider` extends Fabric's `FabricBlockLootSubProvider`. A table added for any block is written at that block's loot table id, so `add(Blocks.STONE_STAIRS, ...)` writes `data/minecraft/loot_table/blocks/stone_stairs.json`, which replaces vanilla's: for each id only the top pack's file is read ([[recipes]], "How recipes load"). The missing-table check covers only Caramel's own blocks and runs only under strict validation (`FabricBlockLootSubProvider.generate`; see "Traps").
 - Vanilla's block loot sets a random sequence named after each table, `"random_sequence": "minecraft:blocks/<id>"`, and Fabric's provider writes none; `CaramelBlockLootProvider.add` sets it on every table.
-- `createSingleItemTableWithSilkTouch(block, drop)` gives the block itself with Silk Touch and the other item otherwise, as vanilla's stone does with cobblestone. `createSlabItemTable(slab)` gives 2 for a double slab. No vanilla helper does both: the Silk Touch branch of `createSelfDropDispatchTable` is a plain item, so a double slab would give 1. `slabWithSilkTouch` puts the double-slab count on both branches.
+- `createSingleItemTableWithSilkTouch(block, drop)` gives the block itself with Silk Touch and the other item otherwise, as vanilla's stone does with cobbled stone. `createSlabItemTable(slab)` gives 2 for a double slab. No vanilla helper does both: the Silk Touch branch of `createSelfDropDispatchTable` is a plain item, so a double slab would give 1. `slabWithSilkTouch` puts the double-slab count on both branches.
 
 ## Tags
 

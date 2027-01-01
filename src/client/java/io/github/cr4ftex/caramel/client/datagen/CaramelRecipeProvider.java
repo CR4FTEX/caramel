@@ -86,7 +86,7 @@ public class CaramelRecipeProvider extends FabricRecipeProvider {
 	private static final int BRICKS_PER_STAIRS = 3;
 	private static final int BRICKS_PER_SLAB = 2;
 	private static final int BRICKS_PER_WALL = 2;
-	// What a piece smelts in, by what it is worth in blocks: of vanilla's cobblestone into stone, 200 ticks and 0.1
+	// What a piece smelts in, by what it is worth in blocks: of vanilla's cobbled stone into stone, 200 ticks and 0.1
 	// experience a block, a stair is worth 3/4 (C-001), a slab and a wall 1/2 (C-002, C-008), a button 1/20 (C-007) and
 	// a pressure plate 1/16 (C-003). The recipe category is the one the piece's crafting recipe uses.
 	private static final int SMELTING_TICKS = 200;
@@ -446,7 +446,7 @@ public class CaramelRecipeProvider extends FabricRecipeProvider {
 					.pattern("W#W")
 					.unlockedBy(getHasName(StoneFamily.STONE_TILES), has(StoneFamily.STONE_TILES))
 					.save(output, vanillaKey(StoneFamily.STONE_TILE_FENCE));
-			// As vanilla smelts Cobblestone into Stone, and each piece as its block: its stairs, slab, wall, button and
+			// As vanilla smelts Cobbled Stone into Stone, and each piece as its block: its stairs, slab, wall, button and
 			// pressure plate. Vanilla's smelting of Smooth Stone from Stone is its own.
 			smeltingLikeStone(Blocks.STONE, Blocks.MOSSY_COBBLESTONE, RecipeCategory.BUILDING_BLOCKS, 1, 1);
 			smeltPieces(CaramelBlockFamilies.COBBLESTONE, BlockFamilies.COBBLESTONE, CaramelBlockFamilies.STONE, BlockFamilies.STONE);
