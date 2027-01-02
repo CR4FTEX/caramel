@@ -102,7 +102,7 @@ Everyone who made something for Caramel, and what they made:
 - Code is licensed under the MIT License. See [LICENSE](LICENSE).
 - Art assets (textures, models, animations, sounds and the icon) are licensed
   under CC BY-NC-SA 4.0. See [LICENSE-ASSETS](LICENSE-ASSETS).
-- Entity model and animation code is kept in its own folder,
+- Entity model and animation code goes in its own folder,
   `src/client/java/io/github/cr4ftex/caramel/client/model/`, and is covered by
   the art license (CC BY-NC-SA 4.0), not the MIT License.
 
