@@ -51,7 +51,7 @@ Choices made by the AI that the owner can change:
 ## Found while checking
 
 - **A stale jar can lack the license files.** Gradle drops a missing license file from the jar without any error; `caramel-vault/licensing.md` has the check.
-- **Hand edits to generated files are not kept for good.** Datagen keeps a hand edit until the provider's output for that file changes, and a fresh clone loses it. It also deletes any file in `src/main/generated/` that no provider made. CONTRIBUTING says so.
+- **Hand edits to generated files are not kept for good.** Datagen keeps a hand edit until the provider's output for that file changes, and a fresh clone loses it. It also deletes any file in `src/main/generated/` that no provider made. CONTRIBUTING says so. CI now catches both: after the build it reruns datagen and fails if `src/main/generated/` changed (`caramel-vault/ci.md`).
 - **`blank_issues_enabled: false` restricts only people without write access.** Every collaborator has write access on a repository owned by a personal account, so they keep the "Blank issue" option. The forms are the default, not a gate.
 
 ## Ideas
